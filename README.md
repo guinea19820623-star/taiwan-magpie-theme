@@ -1,6 +1,6 @@
 # Claude Desktop 台灣藍鵲外觀 · Taiwan Blue Magpie Theme
 
-<img src="docs/preview.png" alt="夜色裡，白色線條畫成的台灣藍鵲背對著停在枯枝上，長尾垂下，紅嘴；左下用亮金色寫著台灣藍鵲 Taiwan Blue Magpie" width="800">
+<img src="docs/opening.gif" alt="開場動畫：夜色裡，白色線條畫成的台灣藍鵲背對著停在枯枝上，長尾垂下，紅嘴；左下用亮金色寫著台灣藍鵲 Taiwan Blue Magpie" width="800">
 
 替 Claude Desktop 的 Code 分頁鋪上一張夜色裡的銅版畫。每次開啟對話，白色的線條會像好幾支筆同時下筆，從頭的輪廓開始，一道道畫出停在枯枝上的台灣藍鵲：背上的羽毛、順著羽軸往後下斜收攏的翅膀、黑白相間的長尾，最後點上紅嘴。鳥畫好之後，左下角用亮金色一筆一筆寫出「台灣藍鵲」與 *Taiwan Blue Magpie*，筆尖帶著仙女棒的星火。整張圖沒有一張照片或點陣圖，全部是數學算出來的線條：疏密就是明暗。
 
