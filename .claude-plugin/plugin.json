@@ -1,0 +1,23 @@
+{
+  "name": "taiwan-magpie-theme",
+  "version": "1.0.0",
+  "description": "台灣藍鵲：銅版雕刻風的純線條夜景。開場時白色線條一道道畫出停在枯枝上的台灣藍鵲，再用亮金色一筆一筆寫上「台灣藍鵲 Taiwan Blue Magpie」，筆尖帶著仙女棒的星火；按「重播開場」，畫面化成細小光點散去，再重新畫一次；按「鳥鳴聲」聽真實的藍鵲叫聲。A night plate of the Taiwan blue magpie in engraved white lines for the Claude Desktop Code tab: the lines draw the bird, then the title is written in gold with a sparkler at the pen tip.",
+  "author": {
+    "name": "guinea19820623-star",
+    "url": "https://github.com/guinea19820623-star"
+  },
+  "homepage": "https://github.com/guinea19820623-star/taiwan-magpie-theme",
+  "repository": "https://github.com/guinea19820623-star/taiwan-magpie-theme",
+  "license": "MIT AND CC-BY-NC-SA-4.0 AND OFL-1.1",
+  "keywords": [
+    "theme",
+    "backdrop",
+    "taiwan",
+    "bird",
+    "magpie",
+    "engraving",
+    "line-art",
+    "calligraphy",
+    "night"
+  ]
+}

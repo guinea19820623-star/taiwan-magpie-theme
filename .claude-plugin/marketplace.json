@@ -1,0 +1,6 @@
+{
+  "name": "taiwan-magpie-theme",
+  "owner": { "name": "guinea19820623-star" },
+  "description": "Claude Desktop 台灣藍鵲外觀：銅版雕刻風的線條夜景 / A Taiwan blue magpie engraving theme for the Claude Desktop Code tab",
+  "plugins": [{ "name": "taiwan-magpie-theme", "source": "./" }]
+}

@@ -1,0 +1,4 @@
+tools/preview/
+tools/*.svg
+out/
+.claude-plugin/types/
